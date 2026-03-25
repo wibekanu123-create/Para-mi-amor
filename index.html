@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Una sorpresa para ti 🎀</title>
+    <style>
+        body {
+            background-color: #ffdae9; /* Rosa Hello Kitty */
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            border: 5px solid #f9a8d4;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            max-width: 400px;
+            width: 90%;
+        }
+        .hidden { display: none; }
+        h1 { color: #ff4d94; }
+        input {
+            padding: 10px;
+            border-radius: 10px;
+            border: 2px solid #ffb3d9;
+            margin-bottom: 10px;
+            width: 80%;
+        }
+        button {
+            background-color: #ff4d94;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover { background-color: #e63980; }
+        .bow { font-size: 40px; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="container" id="login">
+    <div class="bow">🎀</div>
+    <h1>Acceso Privado</h1>
+    <p>Introduce la contraseña mágica:</p>
+    <input type="password" id="passwordInput" placeholder="Contraseña...">
+    <br>
+    <button onclick="checkPassword()">Entrar</button>
+</div>
+
+<div class="container hidden" id="message">
+    <div class="bow">🍎</div>
+    <h1>¡Hola, mi cachetoncita hermosa!</h1>
+    <p id="text">
+        te amo mi amor, con todo mi corazón y mi alma,eres la niña mas linda y preciosa
+      de todo el mundo, y la que quiero para toooda la vida, no se que sería mi vida sin tí
+      sigo sin creer la manera em que nos conocímos, pq ¿encerio fue por tu ex? JAKSJA.
+      Aún así, siempre te voy a estar agradecido por la manera en que cambiaste mi forma de ver
+      al mundo y por como día con día me haces ser el niño más especiál de todo el maldito planeta.
+      pero yayaya, por q faltan mas piezas del rompecabezas, la proxima pieza es "que pasó una noche
+      a las 4 de la mañana mientras estabamos en llamada?"
+         Te amoooo🎀✨
+    </p>
+    <div style="font-size: 50px;">🐱</div>
+    <button onclick="alert('¡Te amo infinito!')">¡Haz clic aquí!</button>
+</div>
+
+<script>
+    function checkPassword() {
+        const pass = document.getElementById('passwordInput').value;
+        // AQUÍ ELIGES LA CONTRASEÑA (Actualmente es: gatito)
+        if (pass.toLowerCase() === "2405") {
+            document.getElementById('login').classList.add('hidden');
+            document.getElementById('message').classList.remove('hidden');
+        } else {
+            alert("Contraseña incorrecta... ¡Intenta de nuevo! 🎀");
+        }
+    }
+</script>
+
+</body>
+</html>
